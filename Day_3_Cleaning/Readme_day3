@@ -1,0 +1,87 @@
+# Student Data Quality Check
+
+A small student dataset used to practise **data cleaning and validation in Spresdsheet**: checking for blank names, duplicate records, spelling errors in the placement status, and eligibility for PMT.
+
+## Dataset
+
+The dataset has 8 student records.
+
+| Student ID | Student name | CGPA | Attendance | Placement Status | Is the name present or not | Duplicate name | Eligible for PMT | Spell check for PMT status |
+|---|---|---|---|---|---|---|---|---|
+| 1 | Gowsiga | 8.2 | 95 | yes | Not blank | 1 | eligible | Correct spelling |
+| 2 | Harini | 8 | 80 | Yes | Not blank | 1 | eligible | Check spelling |
+| 3 | Nithya | 7.5 | 90 | no | Not blank | 1 | eligible | Correct spelling |
+| 4 | Raji | 9 | 85 | no | Not blank | 1 | eligible | Correct spelling |
+| 5 | Swetha | 8.7 | 81 | yes | Not blank | 1 | eligible | Correct spelling |
+| 6 | Megana | 7.8 | 98 | yes | Not blank | 2 | eligible | Correct spelling |
+| 7 | *(blank)* | 5 | 82 | no | Blank | 0 | Not eligible | Correct spelling |
+| 8 | Megana | 7.8 | 98 | yes | Not blank | 1 | eligible | Correct spelling |
+
+## Column Description
+
+| Column | Type | Description |
+|---|---|---|
+| Student ID | Input | Unique ID of the student |
+| Student name | Input | Name of the student |
+| CGPA | Input | Cumulative
+| Attendance | Input | Attendance percentage (valid range: 0 to 100) |
+| Placement Status | Input | `yes` if placed, `no` if not placed |
+| Is the name present or not | Check | Shows `Blank` if the name is missing, otherwise `Not blank` |
+| Duplicate name | Check | Number of times the name appears in the list (0 for a blank name) |
+| Eligible for PMT | Check | `eligible` or `Not eligible` based on the eligibility rule |
+| Spell check for PMT status | Check | Checks that Placement Status is spelled exactly as `yes` or `no` |
+
+## Checks Performed
+
+1. **Blank check:** finds students whose name is missing.
+2. **Duplicate check:** counts how many times each name appears.
+3. **Spell check:** compares Placement Status against the allowed values.
+4. **Eligibility check:** decides whether the student is eligible for PMT.
+
+## Excel Formulas Used
+
+Assuming the data starts at row 2 (A = Student ID, B = Name, C = CGPA, D = Attendance, E = Placement Status):
+
+```excel
+# Is the name present or not (column F)
+=IF(B2="","Blank","Not blank")
+
+# Duplicate name (column G)
+=IF(B2="",0,COUNTIF($B$2:$B$9,B2))
+
+# Eligible for PMT (column H) - example rule, adjust to your criteria
+=IF(AND(F2="Not blank",C2>=7),"eligible","Not eligible")
+
+# Spell check for PMT status (column I) - case-sensitive
+=IF(OR(EXACT(E2,"yes"),EXACT(E2,"no")),"Correct spelling","Check spelling")
+```
+
+> **Note:** The eligibility rule is not defined in the data. The formula above (name present and CGPA of 7 or more) matches all 8 rows, but please replace it with your actual PMT criteria.
+
+## Findings
+
+- **Duplicate record:** Megana appears twice (IDs 6 and 8) with identical CGPA, attendance and placement status. One of these records should be removed.
+- **Blank name:** Student ID 7 has no name and is marked `Not eligible`.
+- **Inconsistent duplicate count:** Megana's count is `2` in row 6 but `1` in row 8. Both rows should show `2` because the formula counts the whole column.
+- **Case mismatch:** Harini's status is `Yes` (capital Y) while all others are lowercase. It is flagged `Check spelling` because the check is case-sensitive, even though the spelling itself is correct.
+- **Inconsistent label:** Row 8 shows `Correct Spelling` (capital S) while the other rows show `Correct spelling`.
+
+## Suggested Cleaning Steps
+
+1. Remove the duplicate Megana record (ID 8).
+2. Fill in the missing name for Student ID 7, or remove the record.
+3. Change `Yes` to `yes` in row 2, or make the check case-insensitive.
+4. Use consistent wording for the output labels.
+
+## How to Use
+
+1. Download or clone this repository.
+2. Open the Excel file.
+3. Enter or paste student data in columns A to E.
+4. Columns F to I calculate automatically.
+
+## Tools Used
+
+- Microsoft Excel (`IF`, `COUNTIF`, `EXACT`, `AND`, `OR`)
+
+                                                                        
