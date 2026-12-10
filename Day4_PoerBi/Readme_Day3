@@ -1,0 +1,97 @@
+# Power BI Dashboards: Student, Real Estate and Internship Analysis
+
+A collection of three interactive **Power BI** dashboards built on small practice datasets. The project demonstrates how to build tables, matrices, cards, pie, donut, bar, column, area and combo charts to summarise and compare data.
+
+## Dashboards
+
+| # | Dashboard | Focus |
+|---|---|---|
+| 1 | Student Performance and Placement | CGPA, attendance and placement status of students |
+| 2 | Real Estate Mediator Analysis | Property price and mediator amount across buyers, sellers and intermediaries |
+| 3 | Internship Details | Fees paid, subjects and mentors for internship students |
+
+---
+
+## 1. Student Performance and Placement Dashboard
+
+![Student Dashboard](images/student_dashboard.png)
+
+### Dataset
+
+| Student ID | Student name | CGPA | Attendance | Placement Status |
+|---|---|---|---|---|
+| 1 | Gowsiga | 8.2 | 95 | yes |
+| 2 | Harini | 8 | 80 | yes |
+| 3 | Nithya | 7.5 | 90 | no |
+| 4 | Raji | 9 | 85 | no |
+| 5 | Swetha | 8.7 | 81 | yes |
+| 6 | Megana | 7.8 | 98 | yes |
+
+### Visuals Used
+
+- **Pie chart:** count of attendance, placement status and CGPA by Student ID
+- **Stacked column chart:** count of placement status, attendance and CGPA by student name and ID
+- **Bar chart:** count of student name by attendance, placement status, CGPA and name
+- **Donut chart:** count of attendance, placement status and CGPA by student name (total of 6 students)
+- **100% stacked area chart:** attendance, placement status and CGPA by student name
+- **Table:** full student details
+
+---
+
+## 2. Real Estate Mediator Analysis Dashboard
+
+![Real Estate Dashboard](images/real_estate_dashboard.png)
+
+### Dataset
+
+| Buyer | Seller | Intermediary | Price | Mediator Amount |
+|---|---|---|---|---|
+| Anu | Nive | Saki | 3000 | 300 |
+| Hari | Gowsi | Raji | 2500 | 200 |
+| Muthu | Mani | Chandru | 5000 | 500 |
+| Sankar | Balu | Priya | 1000 | 110 |
+| **Total** | | | **11500** | **1110** |
+
+### Visuals Used
+
+- **Matrix:** buyers and sellers with the mediator amount
+- **Table:** buyers with sum of mediator amount, sum of price and intermediary
+- **Cards (multi-row):** sum of price and sum of mediator amount for each buyer, seller and intermediary group
+- **Area chart:** sum of price and sum of mediator amount by buyers, sellers and intermediaries
+- **Donut chart:** sum of mediator amount and sum of price by sellers
+
+### Key Insights
+
+- Total property value is **11,500** and total mediator amount is **1,110**.
+- The highest-value deal is **Muthu / Mani / Chandru** at 5,000 price with a 500 mediator amount.
+- The lowest-value deal is **Sankar / Balu / Priya** at 1,000 price with a 110 mediator amount.
+
+---
+
+## 3. Internship Details Dashboard
+
+![Internship Dashboard](images/internship_dashboard.png)
+
+### Dataset
+
+| Name | Subject | Fees Paid | Mentor |
+|---|---|---|---|
+| Anu | AIML | 999 | XYZ |
+| Gowsi | data science | 999 | XXX |
+| Harsha | AIML | 1200 | XYZ |
+| Nive | data science | 1500 | XXX |
+| Swetha | data science | 1200 | XXX |
+| **Total** | | **5898** | |
+
+### Visuals Used
+
+- **Bar chart:** count of name by fees paid, subject and name
+- **Table:** name, subject, fees paid and mentor with a total
+- **Donut chart:** sum of fees paid and count of subject by name
+- **Combo chart (column and line):** count of mentor, count of subject and sum of fees paid
+- **Area chart:** count of subject by name and subject
+
+
+
+
+
