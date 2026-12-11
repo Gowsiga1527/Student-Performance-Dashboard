@@ -1,0 +1,93 @@
+# 📶 Mobile Network Performance Analysis and Fault Identification
+
+A data analytics project that measures mobile network performance across five everyday locations, scores each reading on four key metrics, and identifies the places where the network is weak. The results are shown in an interactive Power BI dashboard.
+
+![Dashboard Preview](dashboard.png)
+
+## 📌 Project Overview
+
+Mobile connectivity varies a lot from place to place. This project collects network readings from five locations, classifies each reading as **Good / Moderate / Poor**, and finds the locations and conditions where the network performs worst.
+
+**Objectives**
+- Measure signal strength, latency, packet loss and throughput at different locations
+- Compare **4G vs 5G** performance
+- Convert raw metrics into quality scores and an overall network rating
+- Identify problem areas (faults) using the scores
+- Visualise everything in an interactive dashboard
+
+## 📂 Dataset
+
+**File:** `mobile_network_analysis_results.csv`
+**Records:** 150 readings | **Period:** 1 Nov 2026 – 29 Nov 2026
+
+| Column | Description |
+|---|---|
+| `Date` | Timestamp of the reading |
+| `Location` | Bus Stand, College, Home, Market, Railway Station (30 readings each) |
+| `Network_Type` | 4G (104 readings) or 5G (46 readings) |
+| `Signal_Strength_dBm` | Received signal strength (closer to 0 is better) |
+| `Latency_ms` | Network delay in milliseconds |
+| `Packet_Loss_pct` | Percentage of lost packets |
+| `Throughput_Mbps` | Data speed in Mbps |
+| `*_Quality` | Good / Moderate / Poor label for each metric |
+| `*_Score` | Numeric score for each metric (0 = Poor, 1 = Moderate, 2 = Good) |
+| `Overall_Score` | Sum of the four metric scores (0–8) |
+| `Overall_Network_Quality` | Final rating based on the overall score |
+
+## 🧮 Scoring Methodology
+
+| Metric | Good (2) | Moderate (1) | Poor (0) |
+|---|---|---|---|
+| Signal Strength | ≥ -85 dBm | -100 to -85 dBm | < -100 dBm |
+| Latency | < 50 ms | 50 – 100 ms | > 100 ms |
+| Packet Loss | ≤ 1 % | 1 – 3 % | > 3 % |
+| Throughput | ≥ 25 Mbps | 10 – 25 Mbps | < 10 Mbps |
+
+**Overall rating (sum of the four scores):**
+- **Good:** 7 – 8
+- **Moderate:** 4 – 6
+- **Poor:** 0 – 3
+
+## 📊 Dashboard Features
+
+- **KPI cards:** average signal strength, latency, packet loss and throughput
+- **Slicers:** filter by Location and Network Type (4G / 5G)
+- **Average latency by location**
+- **Average signal strength by location**
+- **Average throughput: 4G vs 5G**
+- **Overall network quality distribution** (pie chart)
+- **Latency variation over time** (line chart)
+
+## 🔍 Key Findings
+
+**Overall averages**
+
+| Signal Strength | Latency | Packet Loss | Throughput |
+|---|---|---|---|
+| -86.69 dBm | 64.75 ms | 1.89 % | 33.25 Mbps |
+
+**Network quality split:** Good 42.67 % (64) · Poor 32 % (48) · Moderate 25.33 % (38)
+
+**By location**
+
+| Location | Avg Signal (dBm) | Avg Latency (ms) | Avg Packet Loss (%) | Avg Throughput (Mbps) |
+|---|---|---|---|---|
+| College | -75.54 | 37.52 | 0.73 | 56.13 |
+| Market | -79.53 | 45.57 | 0.90 | 41.83 |
+| Home | -84.06 | 45.84 | 1.39 | 36.95 |
+| Railway Station | -94.00 | 86.09 | 2.61 | 17.91 |
+| Bus Stand | -100.31 | 108.71 | 3.84 | 13.46 |
+
+**Insights**
+- 🔴 **Bus Stand is the weakest location.** All 30 readings were rated Poor, with the highest latency and packet loss and the lowest signal and throughput.
+- 🟠 **Railway Station is the second weakest.** 18 of 30 readings were Poor and the other 12 were Moderate.
+- 🟢 **College has the best network.** 29 of 30 readings were Good.
+- ⚡ **5G is faster than 4G.** Average throughput is about 41.3 Mbps on 5G vs 29.7 Mbps on 4G, and latency is lower on 5G (56.6 ms vs 68.4 ms).
+- 📉 **Weak signal goes with poor performance.** Locations with weaker signal also show higher latency, higher packet loss and lower throughput, which points to coverage as the main cause of the faults.
+- 🕒 **Latency spikes repeat.** The time trend shows peaks that recur through the month.
+
+## 🛠️ Tools & Technologies
+
+- **Power BI:** dashboard and visualisation
+- **CSV / Excel:** data collection and storage
+- **DAX:** measures and calculations
