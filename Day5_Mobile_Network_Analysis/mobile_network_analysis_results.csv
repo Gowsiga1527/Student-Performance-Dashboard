@@ -1,0 +1,151 @@
+Date,Location,Network_Type,Signal_Strength_dBm,Latency_ms,Packet_Loss_pct,Throughput_Mbps,Signal_Quality,Latency_Quality,Packet_Loss_Quality,Throughput_Quality,Signal_Score,Latency_Score,Packet_Loss_Score,Throughput_Score,Overall_Score,Overall_Network_Quality
+2026-11-01 09:45:00,College,4G,-72.2,52.1,0.0,36.28,Good,Moderate,Good,Good,2,1,2,2,7,Good
+2026-11-08 18:45:00,Home,5G,-83.1,27.8,1.9,53.4,Good,Good,Moderate,Good,2,2,1,2,7,Good
+2026-11-15 18:30:00,Bus Stand,5G,-97.7,79.2,4.1,7.32,Moderate,Moderate,Poor,Poor,1,1,0,0,2,Poor
+2026-11-22 20:45:00,Railway Station,4G,-94.9,80.8,3.68,15.61,Moderate,Moderate,Poor,Moderate,1,1,0,1,3,Poor
+2026-11-29 17:45:00,Market,4G,-78.3,52.5,1.33,42.88,Good,Moderate,Moderate,Good,2,1,1,2,6,Moderate
+2026-11-07 20:30:00,College,5G,-77.6,17.4,1.29,79.76,Good,Good,Moderate,Good,2,2,1,2,7,Good
+2026-11-14 14:00:00,Home,4G,-88.1,61.8,1.79,36.89,Moderate,Moderate,Moderate,Good,1,1,1,2,5,Moderate
+2026-11-21 18:45:00,Bus Stand,5G,-99.4,95.3,4.5,17.96,Moderate,Moderate,Poor,Moderate,1,1,0,1,3,Poor
+2026-11-28 19:00:00,Railway Station,4G,-92.6,100.5,1.53,14.12,Moderate,Poor,Moderate,Moderate,1,0,1,1,3,Poor
+2026-11-05 15:15:00,Market,4G,-82.4,69.4,0.31,47.71,Good,Moderate,Good,Good,2,1,2,2,7,Good
+2026-11-13 19:30:00,College,5G,-74.2,38.4,1.37,76.74,Good,Good,Moderate,Good,2,2,1,2,7,Good
+2026-11-20 16:00:00,Home,4G,-79.7,49.1,0.18,21.8,Good,Good,Good,Moderate,2,2,2,1,7,Good
+2026-11-27 19:00:00,Bus Stand,4G,-86.68859060402684,128.4,3.46,12.43,Moderate,Poor,Poor,Moderate,1,0,0,1,2,Poor
+2026-11-04 21:30:00,Railway Station,4G,-91.7,81.1,2.41,13.56,Moderate,Moderate,Moderate,Moderate,1,1,1,1,4,Moderate
+2026-11-11 18:30:00,Market,4G,-83.3,47.2,1.38,43.02,Good,Good,Moderate,Good,2,2,1,2,7,Good
+2026-11-19 14:15:00,College,4G,-78.1,36.8,0.0,34.98,Good,Good,Good,Good,2,2,2,2,8,Good
+2026-11-26 12:00:00,Home,5G,-81.0,27.0,0.9,58.09,Good,Good,Good,Good,2,2,2,2,8,Good
+2026-11-03 11:45:00,Bus Stand,5G,-104.7,89.0,3.04,12.9,Poor,Moderate,Poor,Moderate,0,1,0,1,2,Poor
+2026-11-10 09:15:00,Railway Station,4G,-91.8,94.6,2.22,3.99,Moderate,Moderate,Moderate,Poor,1,1,1,0,3,Poor
+2026-11-17 08:45:00,Market,5G,-78.8,37.0,2.28,54.4,Good,Good,Moderate,Good,2,2,1,2,7,Good
+2026-11-25 16:00:00,College,4G,-74.9,58.4,1.47,51.21,Good,Moderate,Moderate,Good,2,1,1,2,6,Moderate
+2026-11-02 17:00:00,Home,4G,-87.2,38.1,0.89,19.61,Moderate,Good,Good,Moderate,1,2,2,1,6,Moderate
+2026-11-09 16:30:00,Bus Stand,4G,-108.4,102.8,4.05,18.54,Poor,Poor,Poor,Moderate,0,0,0,1,1,Poor
+2026-11-16 11:15:00,Railway Station,4G,-91.9,76.2,0.99,19.41,Moderate,Moderate,Good,Moderate,1,1,2,1,5,Moderate
+2026-11-23 21:15:00,Market,4G,-84.1,44.9,1.85,40.41,Good,Good,Moderate,Good,2,2,1,2,7,Good
+2026-11-01 15:00:00,College,4G,-84.4,30.7,0.76,63.91,Good,Good,Good,Good,2,2,2,2,8,Good
+2026-11-08 21:45:00,Home,4G,-86.5,34.2,0.43,25.47,Moderate,Good,Good,Good,1,2,2,2,7,Good
+2026-11-15 15:15:00,Bus Stand,5G,-95.8,78.5,4.55,19.41,Moderate,Moderate,Poor,Moderate,1,1,0,1,3,Poor
+2026-11-22 16:30:00,Railway Station,4G,-97.3,97.7,2.34,5.97,Moderate,Moderate,Moderate,Poor,1,1,1,0,3,Poor
+2026-11-29 21:45:00,Market,5G,-72.1,39.1,0.91,59.12,Good,Good,Good,Good,2,2,2,2,8,Good
+2026-11-07 14:15:00,College,5G,-77.1,46.2,1.14,83.42,Good,Good,Moderate,Good,2,2,1,2,7,Good
+2026-11-14 13:15:00,Home,5G,-89.8,65.3,2.58,44.78,Moderate,Moderate,Moderate,Good,1,1,1,2,5,Moderate
+2026-11-21 18:00:00,Bus Stand,4G,-106.5,104.6,4.31,7.45,Poor,Poor,Poor,Poor,0,0,0,0,0,Poor
+2026-11-28 14:30:00,Railway Station,4G,-92.3,112.1,2.77,22.8,Moderate,Poor,Moderate,Moderate,1,0,1,1,3,Poor
+2026-11-05 21:00:00,Market,4G,-85.2,28.7,0.3,35.99,Moderate,Good,Good,Good,1,2,2,2,7,Good
+2026-11-13 08:30:00,College,5G,-74.8,22.4,0.54,78.62,Good,Good,Good,Good,2,2,2,2,8,Good
+2026-11-20 15:30:00,Home,5G,-83.8,30.1,1.02,48.58,Good,Good,Moderate,Good,2,2,1,2,7,Good
+2026-11-27 10:30:00,Bus Stand,4G,-100.5,121.4,5.81,27.89,Poor,Poor,Poor,Good,0,0,0,2,2,Poor
+2026-11-04 10:45:00,Railway Station,5G,-100.3,62.1,2.95,35.5,Poor,Moderate,Moderate,Good,0,1,1,2,4,Moderate
+2026-11-11 12:45:00,Market,5G,-90.7,34.2,0.15,51.79,Moderate,Good,Good,Good,1,2,2,2,7,Good
+2026-11-19 09:15:00,College,4G,-76.5,11.6,0.0,67.16,Good,Good,Good,Good,2,2,2,2,8,Good
+2026-11-26 11:00:00,Home,5G,-73.8,84.1,0.26,43.09,Good,Moderate,Good,Good,2,1,2,2,7,Good
+2026-11-03 13:00:00,Bus Stand,5G,-104.9,88.4,4.42,19.86,Poor,Moderate,Poor,Moderate,0,1,0,1,2,Poor
+2026-11-10 10:15:00,Railway Station,4G,-100.9,87.4,2.49,19.09,Poor,Moderate,Moderate,Moderate,0,1,1,1,3,Poor
+2026-11-17 19:00:00,Market,4G,-75.9,49.3,1.28,39.48,Good,Good,Moderate,Good,2,2,1,2,7,Good
+2026-11-25 18:45:00,College,5G,-73.4,28.2,2.47,83.76,Good,Good,Moderate,Good,2,2,1,2,7,Good
+2026-11-02 21:15:00,Home,4G,-89.6,69.9,1.41,36.32,Moderate,Moderate,Moderate,Good,1,1,1,2,5,Moderate
+2026-11-09 17:00:00,Bus Stand,5G,-97.7,64.74966442953021,3.42,18.32,Moderate,Moderate,Poor,Moderate,1,1,0,1,3,Poor
+2026-11-16 16:30:00,Railway Station,5G,-93.5,67.2,2.82,37.89,Moderate,Moderate,Moderate,Good,1,1,1,2,5,Moderate
+2026-11-23 19:15:00,Market,4G,-80.1,51.4,0.7,23.19,Good,Moderate,Good,Moderate,2,1,2,1,6,Moderate
+2026-11-01 10:15:00,College,4G,-83.7,51.0,0.54,47.45,Good,Moderate,Good,Good,2,1,2,2,7,Good
+2026-11-08 10:30:00,Home,4G,-77.5,60.7,2.59,42.6,Good,Moderate,Moderate,Good,2,1,1,2,6,Moderate
+2026-11-15 14:30:00,Bus Stand,5G,-97.8,104.5,3.56,16.55,Moderate,Poor,Poor,Moderate,1,0,0,1,2,Poor
+2026-11-22 09:15:00,Railway Station,5G,-98.9,82.7,2.55,35.19,Moderate,Moderate,Moderate,Good,1,1,1,2,5,Moderate
+2026-11-29 16:00:00,Market,5G,-76.3,13.1,0.95,46.0,Good,Good,Good,Good,2,2,2,2,8,Good
+2026-11-07 10:45:00,College,4G,-72.8,27.5,0.0,48.3,Good,Good,Good,Good,2,2,2,2,8,Good
+2026-11-14 18:30:00,Home,4G,-82.4,69.3,1.69,11.38,Good,Moderate,Moderate,Moderate,2,1,1,1,5,Moderate
+2026-11-21 17:30:00,Bus Stand,5G,-97.9,116.3,2.15,10.63,Moderate,Poor,Moderate,Moderate,1,0,1,1,3,Poor
+2026-11-28 19:00:00,Railway Station,4G,-86.6,96.5,3.38,11.86,Moderate,Moderate,Poor,Moderate,1,1,0,1,3,Poor
+2026-11-05 10:30:00,Market,4G,-79.8,50.5,1.22,31.23,Good,Moderate,Moderate,Good,2,1,1,2,6,Moderate
+2026-11-13 15:15:00,College,4G,-74.1,53.0,0.0,46.87,Good,Moderate,Good,Good,2,1,2,2,7,Good
+2026-11-20 09:30:00,Home,4G,-88.1,55.0,1.88,32.1,Moderate,Moderate,Moderate,Good,1,1,1,2,5,Moderate
+2026-11-27 17:45:00,Bus Stand,5G,-95.8,100.4,5.66,14.1,Moderate,Poor,Poor,Moderate,1,0,0,1,2,Poor
+2026-11-04 09:00:00,Railway Station,4G,-96.3,92.6,3.75,2.58,Moderate,Moderate,Poor,Poor,1,1,0,0,2,Poor
+2026-11-11 14:15:00,Market,4G,-85.0,53.6,1.42,41.49,Good,Moderate,Moderate,Good,2,1,1,2,6,Moderate
+2026-11-19 15:00:00,College,5G,-74.7,22.6,1.17,75.92,Good,Good,Moderate,Good,2,2,1,2,7,Good
+2026-11-26 17:45:00,Home,4G,-83.3,63.4,1.38,36.77,Good,Moderate,Moderate,Good,2,1,1,2,6,Moderate
+2026-11-03 11:00:00,Bus Stand,4G,-100.0,130.3,3.49,15.69,Moderate,Poor,Poor,Moderate,1,0,0,1,2,Poor
+2026-11-10 20:00:00,Railway Station,4G,-89.9,61.1,1.66,3.66,Moderate,Moderate,Moderate,Poor,1,1,1,0,3,Poor
+2026-11-17 12:45:00,Market,4G,-77.3,42.7,1.16,48.8,Good,Good,Moderate,Good,2,2,1,2,7,Good
+2026-11-25 19:45:00,College,4G,-79.8,58.3,0.87,40.46,Good,Moderate,Good,Good,2,1,2,2,7,Good
+2026-11-02 14:00:00,Home,5G,-87.4,35.2,1.84,61.89,Moderate,Good,Moderate,Good,1,2,1,2,6,Moderate
+2026-11-09 18:30:00,Bus Stand,4G,-106.2,125.1,3.7,1.0,Poor,Poor,Poor,Poor,0,0,0,0,0,Poor
+2026-11-16 13:00:00,Railway Station,4G,-96.7,75.0,2.18,20.85,Moderate,Moderate,Moderate,Moderate,1,1,1,1,4,Moderate
+2026-11-23 11:30:00,Market,4G,-79.2,66.8,0.73,25.71,Good,Moderate,Good,Good,2,1,2,2,7,Good
+2026-11-01 15:30:00,College,4G,-70.4,43.8,0.7,51.14,Good,Good,Good,Good,2,2,2,2,8,Good
+2026-11-08 20:15:00,Home,4G,-83.7,54.4,2.06,24.39,Good,Moderate,Moderate,Moderate,2,1,1,1,5,Moderate
+2026-11-15 18:30:00,Bus Stand,4G,-99.4,105.5,2.53,1.0,Moderate,Poor,Moderate,Poor,1,0,1,0,2,Poor
+2026-11-22 16:15:00,Railway Station,4G,-95.5,120.1,3.58,8.34,Moderate,Poor,Poor,Poor,1,0,0,0,1,Poor
+2026-11-29 12:30:00,Market,5G,-81.4,39.4,1.5,53.5,Good,Good,Moderate,Good,2,2,1,2,7,Good
+2026-11-07 12:30:00,College,4G,-76.0,77.0,0.98,60.9,Good,Moderate,Good,Good,2,1,2,2,7,Good
+2026-11-14 15:45:00,Home,5G,-83.3,38.0,0.58,50.27,Good,Good,Good,Good,2,2,2,2,8,Good
+2026-11-21 15:45:00,Bus Stand,4G,-97.9,128.0,4.67,14.3,Moderate,Poor,Poor,Moderate,1,0,0,1,2,Poor
+2026-11-28 09:15:00,Railway Station,4G,-95.5,105.0,1.23,13.98,Moderate,Poor,Moderate,Moderate,1,0,1,1,3,Poor
+2026-11-05 14:45:00,Market,5G,-73.2,50.1,0.42,43.03,Good,Moderate,Good,Good,2,1,2,2,7,Good
+2026-11-13 15:15:00,College,5G,-62.9,36.2,0.35,73.79,Good,Good,Good,Good,2,2,2,2,8,Good
+2026-11-20 10:30:00,Home,4G,-83.5,50.7,1.83,35.1,Good,Moderate,Moderate,Good,2,1,1,2,6,Moderate
+2026-11-27 14:00:00,Bus Stand,4G,-96.5,142.4,3.02,3.01,Moderate,Poor,Poor,Poor,1,0,0,0,1,Poor
+2026-11-04 19:45:00,Railway Station,4G,-87.0,84.4,3.86,18.18,Moderate,Moderate,Poor,Moderate,1,1,0,1,3,Poor
+2026-11-11 08:15:00,Market,4G,-82.8,32.9,0.64,43.07,Good,Good,Good,Good,2,2,2,2,8,Good
+2026-11-19 16:00:00,College,4G,-78.7,55.2,0.0,40.92,Good,Moderate,Good,Good,2,1,2,2,7,Good
+2026-11-26 11:00:00,Home,5G,-81.8,37.9,1.0,44.97,Good,Good,Good,Good,2,2,2,2,8,Good
+2026-11-03 16:00:00,Bus Stand,4G,-97.5,127.9,4.11,16.01,Moderate,Poor,Poor,Moderate,1,0,0,1,2,Poor
+2026-11-10 15:45:00,Railway Station,5G,-93.4,66.4,2.1,15.36,Moderate,Moderate,Moderate,Moderate,1,1,1,1,4,Moderate
+2026-11-17 13:15:00,Market,4G,-83.6,33.7,0.94,42.01,Good,Good,Good,Good,2,2,2,2,8,Good
+2026-11-25 16:30:00,College,4G,-71.5,49.1,0.67,42.12,Good,Good,Good,Good,2,2,2,2,8,Good
+2026-11-02 17:15:00,Home,4G,-91.2,51.0,1.41,23.9,Moderate,Moderate,Moderate,Moderate,1,1,1,1,4,Moderate
+2026-11-09 15:30:00,Bus Stand,5G,-93.3,110.8,3.6,19.22,Moderate,Poor,Poor,Moderate,1,0,0,1,2,Poor
+2026-11-16 15:30:00,Railway Station,5G,-94.5,54.9,3.27,42.63,Moderate,Moderate,Poor,Good,1,1,0,2,4,Moderate
+2026-11-23 19:15:00,Market,4G,-79.8,71.2,0.02,41.24,Good,Moderate,Good,Good,2,1,2,2,7,Good
+2026-11-01 19:30:00,College,5G,-77.1,8.0,0.0,65.79,Good,Good,Good,Good,2,2,2,2,8,Good
+2026-11-08 21:15:00,Home,5G,-81.8,13.9,1.61,41.2,Good,Good,Moderate,Good,2,2,1,2,7,Good
+2026-11-15 17:00:00,Bus Stand,4G,-104.2,126.1,4.41,15.03,Poor,Poor,Poor,Moderate,0,0,0,1,1,Poor
+2026-11-22 08:15:00,Railway Station,4G,-99.2,94.5,1.56,33.2544966442953,Moderate,Moderate,Moderate,Good,1,1,1,2,5,Moderate
+2026-11-29 08:45:00,Market,5G,-76.4,40.3,0.51,69.61,Good,Good,Good,Good,2,2,2,2,8,Good
+2026-11-07 11:45:00,College,4G,-74.7,28.7,1.18,43.2,Good,Good,Moderate,Good,2,2,1,2,7,Good
+2026-11-14 17:45:00,Home,4G,-89.2,15.8,2.49,54.94,Moderate,Good,Moderate,Good,1,2,1,2,6,Moderate
+2026-11-21 20:15:00,Bus Stand,4G,-102.6,113.7,3.65,1.0,Poor,Poor,Poor,Poor,0,0,0,0,0,Poor
+2026-11-28 17:00:00,Railway Station,4G,-101.5,101.5,4.34,18.55,Poor,Poor,Poor,Moderate,0,0,0,1,1,Poor
+2026-11-05 18:15:00,Market,4G,-77.9,21.0,1.13,35.49,Good,Good,Moderate,Good,2,2,1,2,7,Good
+2026-11-13 11:15:00,College,4G,-67.7,21.4,1.27,50.87,Good,Good,Moderate,Good,2,2,1,2,7,Good
+2026-11-20 12:15:00,Home,4G,-77.9,47.1,0.0,31.84,Good,Good,Good,Good,2,2,2,2,8,Good
+2026-11-27 15:30:00,Bus Stand,4G,-101.4,92.4,2.51,15.34,Poor,Moderate,Moderate,Moderate,0,1,1,1,3,Poor
+2026-11-04 12:30:00,Railway Station,5G,-89.1,75.1,2.13,12.8,Moderate,Moderate,Moderate,Moderate,1,1,1,1,4,Moderate
+2026-11-11 12:15:00,Market,4G,-69.1,53.3,1.31,37.5,Good,Moderate,Moderate,Good,2,1,1,2,6,Moderate
+2026-11-19 16:15:00,College,4G,-69.7,30.2,0.45,43.69,Good,Good,Good,Good,2,2,2,2,8,Good
+2026-11-26 10:30:00,Home,4G,-86.3,45.6,1.45,29.79,Moderate,Good,Moderate,Good,1,2,1,2,6,Moderate
+2026-11-03 09:00:00,Bus Stand,5G,-104.1,80.3,1.94,7.28,Poor,Moderate,Moderate,Poor,0,1,1,0,2,Poor
+2026-11-10 21:15:00,Railway Station,4G,-88.4,87.3,1.88,16.49,Moderate,Moderate,Moderate,Moderate,1,1,1,1,4,Moderate
+2026-11-17 18:00:00,Market,4G,-85.6,55.4,0.82,44.83,Moderate,Moderate,Good,Good,1,1,2,2,6,Moderate
+2026-11-25 10:00:00,College,4G,-81.2,37.8,0.63,37.06,Good,Good,Good,Good,2,2,2,2,8,Good
+2026-11-02 08:15:00,Home,4G,-85.8,36.7,1.12,42.15,Moderate,Good,Moderate,Good,1,2,1,2,6,Moderate
+2026-11-09 16:00:00,Bus Stand,4G,-105.6,139.9,4.03,17.91,Poor,Poor,Poor,Moderate,0,0,0,1,1,Poor
+2026-11-16 14:00:00,Railway Station,4G,-91.8,91.9,3.14,15.31,Moderate,Moderate,Poor,Moderate,1,1,0,1,3,Poor
+2026-11-23 08:45:00,Market,4G,-77.1,59.1,0.0,18.77,Good,Moderate,Good,Moderate,2,1,2,1,6,Moderate
+2026-11-01 14:00:00,College,4G,-81.1,10.1,0.88,56.38,Good,Good,Good,Good,2,2,2,2,8,Good
+2026-11-08 15:30:00,Home,4G,-85.9,38.6,1.21,29.31,Moderate,Good,Moderate,Good,1,2,1,2,6,Moderate
+2026-11-15 15:15:00,Bus Stand,4G,-92.1,135.0,3.06,18.7,Moderate,Poor,Poor,Moderate,1,0,0,1,2,Poor
+2026-11-22 15:45:00,Railway Station,4G,-87.8,100.5,3.29,22.73,Moderate,Poor,Poor,Moderate,1,0,0,1,2,Poor
+2026-11-29 20:00:00,Market,4G,-80.6,38.7,0.0,54.14,Good,Good,Good,Good,2,2,2,2,8,Good
+2026-11-07 12:30:00,College,4G,-74.7,58.3,0.81,49.83,Good,Moderate,Good,Good,2,1,2,2,7,Good
+2026-11-14 17:30:00,Home,4G,-83.7,32.5,1.16,31.28,Good,Good,Moderate,Good,2,2,1,2,7,Good
+2026-11-21 15:45:00,Bus Stand,4G,-100.9,121.7,3.84,9.17,Poor,Poor,Poor,Poor,0,0,0,0,0,Poor
+2026-11-28 10:30:00,Railway Station,4G,-97.7,72.2,3.11,20.52,Moderate,Moderate,Poor,Moderate,1,1,0,1,3,Poor
+2026-11-05 21:45:00,Market,4G,-76.0,62.9,1.82,39.35,Good,Moderate,Moderate,Good,2,1,1,2,6,Moderate
+2026-11-13 16:30:00,College,4G,-74.3,43.7,1.83,57.9,Good,Good,Moderate,Good,2,2,1,2,7,Good
+2026-11-20 11:45:00,Home,5G,-84.6,43.8,1.04,41.2,Good,Good,Moderate,Good,2,2,1,2,7,Good
+2026-11-27 13:30:00,Bus Stand,4G,-104.1,122.7,3.48,13.2,Poor,Poor,Poor,Moderate,0,0,0,1,1,Poor
+2026-11-04 14:00:00,Railway Station,5G,-95.4,92.5,1.77,5.6,Moderate,Moderate,Moderate,Poor,1,1,1,0,3,Poor
+2026-11-11 20:30:00,Market,5G,-79.8,34.9,1.97,32.49,Good,Good,Moderate,Good,2,2,1,2,7,Good
+2026-11-19 15:45:00,College,4G,-81.6,32.3,0.2,39.95,Good,Good,Good,Good,2,2,2,2,8,Good
+2026-11-26 15:00:00,Home,4G,-74.8,47.0,2.72,32.32,Good,Good,Moderate,Good,2,2,1,2,7,Good
+2026-11-03 19:30:00,Bus Stand,5G,-99.3,97.5,6.34,23.61,Moderate,Moderate,Poor,Moderate,1,1,0,1,3,Poor
+2026-11-10 13:15:00,Railway Station,4G,-95.8,83.7,3.43,17.28,Moderate,Moderate,Poor,Moderate,1,1,0,1,3,Poor
+2026-11-17 13:15:00,Market,4G,-79.3,53.4,0.0,45.0,Good,Moderate,Good,Good,2,1,2,2,7,Good
+2026-11-25 18:00:00,College,4G,-76.3,39.3,0.25,55.48,Good,Good,Good,Good,2,2,2,2,8,Good
+2026-11-02 21:00:00,Home,4G,-86.9,51.3,1.42,22.93,Moderate,Moderate,Moderate,Moderate,1,1,1,1,4,Moderate
+2026-11-09 09:45:00,Bus Stand,4G,-110.5,88.6,3.79,9.01,Poor,Moderate,Poor,Poor,0,1,0,0,1,Poor
+2026-11-16 12:45:00,Railway Station,5G,-91.9,85.2,1.81,14.1,Moderate,Moderate,Moderate,Moderate,1,1,1,1,4,Moderate
+2026-11-23 16:00:00,Market,4G,-74.8,40.5,0.0,23.66,Good,Good,Good,Moderate,2,2,2,1,7,Good
