@@ -1,0 +1,24 @@
+# 🐍 Python Basics: Practice Programs
+
+A collection of beginner-friendly Python programs covering the fundamentals: arithmetic, variables, data types, lists, loops, conditions, and simple data-cleaning checks. All examples use a student marks theme so the concepts connect to each other.
+
+## 📌 Topics Covered
+
+1. Basic arithmetic operations
+2. Variables and printing
+3. Data types with `type()`
+4. Lists
+5. Sum and average with `sum()` and `len()`
+6. Highest and lowest values with `max()` and `min()`
+7. Loops with `if / else` (pass/fail check)
+8. Missing value detection with `None`
+9. Duplicate detection
+10. Removing duplicates with `set()` and `dict.fromkeys()`
+
+## 🎯 Learning Outcomes
+
+- Use variables and understand core data types
+- Work with lists and built-in functions
+- Write loops and conditional statements
+- Detect missing values and duplicates, the first steps of data cleaning
+- Remove duplicates, with and without preserving order
