@@ -1,0 +1,153 @@
+# NumPy Data Analysis Mini Projects
+A collection of 10 beginner-friendly Python projects that use **NumPy** to analyse real-world style data. Each script is self-contained: it creates sample data with NumPy arrays, performs calculations, and prints a formatted report.
+
+## Projects
+
+| No. | Project | Main Concepts | File |
+|-----|---------|---------------|------|
+| 1 | College Student Result Analysis | Array, Mean, Max, Min | `Student_Result_analysis.py` |
+| 2 | Employee Attendance Management | Filtering, Conditions | `Employee_Attendance_Management.py` |
+| 3 | Monthly Business Sales Report | Sum, Average, Diff | `Monthly_Business_Sales_Report.py` |
+| 4 | Employee Salary & Bonus Calculator | Array Operations | `Employee_salary__Bous_Calculator.py` |
+| 5 | Product Stock Analysis | Sorting, Unique | `Product_Stock_Analysis.py` |
+| 6 | Customer Purchase Analysis | Filtering, Statistics | `Customer_Purchase_Analysis.py` |
+| 7 | Hospital Patient Data Analysis | Arrays, Conditions | `Hospital_Patient_data_Analysis.py` |
+| 8 | Exam Result Management | Grades, Pass/Fail | `Exam_result_Management.py` |
+| 9 | Weather Temperature Analysis | Mean, Max, Min | `Weather_Temperature_analysis.py` |
+| 10 | Real Estate Price Analysis | Statistical Operations | `Real_Estate_Price_analysis.py` |
+
+`Student_performance_report.py` is the base sample program that the other projects follow.
+
+## Requirements
+
+- Python 3.8 or higher
+- NumPy
+
+## Installation
+
+```bash
+pip install numpy
+```
+
+## Project Details
+
+### 1. College Student Result Analysis
+Analyses marks of 10 students.
+- Total, average, highest and lowest marks
+- Topper name and marks
+- Passed students (marks >= 50), failed students (marks < 50)
+- Students scoring above 80
+- Grades: **A** (90+), **B** (75-89), **C** (50-74), **F** (below 50)
+- Sorted marks
+
+### 2. Employee Attendance Management
+Tracks attendance for 10 employees over 30 working days.
+- Total and average attendance
+- Employees present (20+ days) and with low attendance (below 20 days)
+- Attendance percentage for each employee
+- Employees with 90% or above, and below 75%
+
+### 3. Monthly Business Sales Report
+Analyses 12 months of sales data.
+- Total annual and average monthly sales
+- Highest and lowest sales, with best and worst month
+- Months with sales above 40000
+- Months below the average
+- Month-to-month sales difference
+
+### 4. Employee Salary & Bonus Calculator
+Calculates bonus and total pay.
+- Total and average salary
+- Bonus rule: **15%** if salary >= 35000, otherwise **10%**
+- Basic salary, bonus and total salary for each employee
+- Employees above and below 30000
+- Total bonus paid and total salary after bonus
+
+### 5. Product Stock Analysis
+Checks the stock level of products.
+- Total, average, maximum and minimum stock
+- Available products
+- Low stock products (below 15)
+- Products with stock above 30
+- Unique product names using `np.unique()`
+- Sorted stock and per-product status
+
+### 6. Customer Purchase Analysis
+Studies customer spending.
+- Total, average, highest and lowest purchase
+- Highest and lowest spending customer
+- Customers spending above 3000 and below 1500
+- VIP customers (purchase above 2500)
+- Spending category: **High** (3000+), **Medium** (1500-2999), **Low** (below 1500)
+- Sorted purchase amounts
+
+### 7. Hospital Patient Data Analysis
+Analyses patient ages and body temperature.
+- Average, maximum and minimum age
+- Average, highest and lowest temperature
+- Patients with high temperature (above 100)
+- Patients with normal temperature
+- Patients above 60 years
+- Status of each patient
+
+### 8. Exam Result Management
+Generates the result sheet for 10 students.
+- Total and average marks
+- Number of passed and failed students
+- Pass mark: **50**
+- Grades: **A+** (90+), **A** (80-89), **B** (70-79), **C** (50-69), **F** (below 50)
+- PASS/FAIL result for each student
+- Highest and lowest marks, and the topper
+
+### 9. Weather Temperature Analysis
+Analyses one week of temperatures.
+- Average, highest and lowest temperature
+- Hottest and coldest day
+- Days above 33, below 30, and between 30 and 35
+- Sorted temperatures
+- Daily status: **Hot** (35+), **Moderate** (30-34), **Cool** (below 30)
+
+### 10. Real Estate Price Analysis
+Analyses property prices across cities.
+- Total, average and median price
+- Highest and lowest price, with locations
+- Properties above 50 lakhs and below 40 lakhs
+- Sorted prices
+- Category: **High** (50 lakhs+), **Medium** (35-49.99 lakhs), **Low** (below 35 lakhs)
+
+## NumPy Concepts Covered
+
+| Concept | Function / Syntax |
+|---------|-------------------|
+| Creating arrays | `np.array()` |
+| Basic statistics | `np.sum()`, `np.mean()`, `np.median()`, `np.max()`, `np.min()` |
+| Finding position | `np.argmax()`, `np.argmin()` |
+| Sorting | `np.sort()` |
+| Unique values | `np.unique()` |
+| Differences | `np.diff()` or `a[1:] - a[:-1]` |
+| Conditional values | `np.where()` |
+| Boolean filtering | `arr[arr > 50]` |
+| Combining conditions | `&` (and), `|` (or) |
+| Array arithmetic | `salary * 0.10`, `attendance / total_days * 100` |
+
+## Sample Output
+
+Running `Student_performance_report.py`:
+
+```
+STUDENT PERFORMANCE REPORT
+--------------------------
+Total Students: 10
+Total Marks: 713
+Average Marks: 71.3
+Highest Marks: 95
+Lowest Marks: 32
+Topper Name: Kumar
+Topper Marks: 95
+
+Passed Students:
+['Arun' 'Priya' 'Divya' 'Kumar' 'Ajay' 'Nisha' 'Vijay' 'Kavya']
+
+Failed Students:
+['Ravi' 'Meena']
+```
