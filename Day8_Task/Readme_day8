@@ -1,0 +1,52 @@
+# Data Analysis Projects using Python (Pandas & NumPy)
+A collection of 10 data analysis programs built with **Pandas** and **NumPy**. Each program is self-contained: it creates a sample dataset, analyses it step by step, prints a final summary report, and exports the results to Excel.
+
+## Projects
+
+| No. | Project | What it analyses | Output file |
+|-----|---------|------------------|-------------|
+| 1 | Student Performance Analysis | Marks, attendance, pass/fail, grades, toppers, department-wise results | Student_Performance_Report.xlsx |
+| 2 | Sales and Revenue Analysis | Revenue, profit, regional and product sales, monthly growth | Sales_Revenue_Report.xlsx |
+| 3 | Employee HR Analytics | Salary, attrition, performance, bonus, department and gender analysis | HR_Analytics_Report.xlsx |
+| 4 | E-Commerce Customer Behaviour | Spending, segmentation, cart abandonment, returns, churn risk | Ecommerce_Customer_Report.xlsx |
+| 5 | Hospital Patient Data Analysis | Length of stay, billing, outcomes, department and age-group trends | Hospital_Patient_Report.xlsx |
+| 6 | Inventory and Stock Management | Stock value, reorder list, fast/slow movers, ABC analysis | Inventory_Stock_Report.xlsx |
+| 7 | Banking Transaction Analysis | Cash flow, channel usage, high-value alerts, outlier detection | Banking_Transaction_Report.xlsx |
+| 8 | College Placement Analytics | Placement %, packages, recruiters, internship impact, readiness | College_Placement_Report.xlsx |
+| 9 | Real Estate Market Analysis | Price per sqft, locality trends, price categories, price prediction | Real_Estate_Report.xlsx |
+| 10 | Social Media Performance | Engagement rate, best platform and post type, follower conversion | Social_Media_Report.xlsx |
+
+## Requirements
+
+- Python 3.8+
+- pandas
+- numpy
+- openpyxl (needed for Excel export)
+
+Install with: `pip install pandas numpy openpyxl`
+
+## How to Run
+
+1. Open Google Colab (or Jupyter Notebook).
+2. Paste each project's code into its own cell.
+3. Run the cell to see the analysis in the output.
+4. Download the generated Excel report from the Files panel.
+
+## Common Structure of Every Program
+
+1. Create the dataset (Pandas DataFrame)
+2. Basic dataset information
+3. Statistical analysis (NumPy and Pandas)
+4. Group-wise and category-wise analysis
+5. Classification using `np.where`, `np.select` and `pd.cut`
+6. Correlation and ranking
+7. Final summary report
+8. Export to Excel
+
+## Key Concepts Used
+
+- DataFrame creation and filtering
+- `groupby()`, `agg()`, `value_counts()`
+- `np.where()`, `np.select()`, `np.corrcoef()`, `np.polyfit()`
+- Date handling with `pd.to_datetime()`
+- Exporting with `to_excel()`
